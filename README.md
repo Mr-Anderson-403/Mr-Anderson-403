@@ -96,7 +96,7 @@
 
 ### 🗃️ N.S.W. – Research & Internship Application Portal (2026)
 
-A Django-based portal for managing academic internship and thesis applications, built during my Web development Internship. [[GitHub]](https://github.com/Alpha-Beta-810/N.S.W.-v7.0)
+A Django-based portal for managing academic internship and thesis applications, built during my Web development Internship. [[GitHub]](https://github.com/not-pointbreak/N.S.W.-v7.0)
 
  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzl1c3o0bW1pbHhvc3liOWxicXFseGE5b2xlMmZsNmp2bDY5ZDlteSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/896NyHxKgOwc8UoIar/200w.webp" align="right" width="240" alt="Animated Graphic" />
 
@@ -108,7 +108,7 @@ A Django-based portal for managing academic internship and thesis applications, 
 
 ### 🔍 MailGlass – Hybrid Phishing Email Detection System (2025)
 
-An AI-powered email threat-analysis platform combining blacklist-based checks (whitelist, PhishTank, VirusTotal) with an ML fallback classifier and domain intelligence. [[GitHub]](https://github.com/Alpha-Beta-810/MailGlass-v3.1)
+An AI-powered email threat-analysis platform combining blacklist-based checks (whitelist, PhishTank, VirusTotal) with an ML fallback classifier and domain intelligence. [[GitHub]](https://github.com/not-pointbreak/MailGlass-v3.1)
 
  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExazF2bHoyemJuaTFkbG9tandnZTNkcWRiaDF5MjhpZm02dTd2ZmlpbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l378rhA6c1QhJDgbu/giphy.gif" align="right" width="240" alt="Animated Graphic" />
 
@@ -120,7 +120,7 @@ An AI-powered email threat-analysis platform combining blacklist-based checks (w
 
 ### 🛡️ PhishGuard – Hybrid Phishing Detection System (2025)
 
-A hybrid threat-detection engine built during my Cybersecurity internship. [[GitHub]](https://github.com/Alpha-Beta-810/PhishGuard-v6.2)
+A hybrid threat-detection engine built during my Cybersecurity internship. [[GitHub]](https://github.com/not-pointbreak/PhishGuard-v6.2)
 
 <img 
 src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbzVzbm02dGR2Z2N2ZWFqNjhibzkyMDRjaGdjeHJtZDA3a2xnMTR3byZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2i7jspnRBYgg6v4Oki/200w.webp" align="right" width="240" alt="Animated Graphic" />
@@ -136,7 +136,7 @@ src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbzVzbm02dGR2Z2N2ZWFqNjhib
 <img 
 src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNno2eGJwd3pkbmEyZjJjbmpubjNqOXJscDU2OXRkbnNnbGg3bmVpaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xUOxeZUc8UFwMgH2MM/200w.webp" height="250" align="right" width="240" alt="Animated Graphic" />
 
-A Laravel-based operations dashboard for delay monitoring, built during my Web Development Internship. [[GitHub]](https://github.com/Alpha-Beta-810/DelayOps-v1.3)
+A Laravel-based operations dashboard for delay monitoring, built during my Web Development Internship. [[GitHub]](https://github.com/not-pointbreak/DelayOps-v1.3)
 
 - **📊 Built equipment/sub-equipment drill-down filtering with dynamic unassigned-time alerts**
 - **🗄️ Replaced static demo data with a database-driven module backed by MySQL**
