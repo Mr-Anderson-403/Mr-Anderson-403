@@ -199,13 +199,13 @@ This project is a simple, self-contained Retrieval-Augmented Generation (RAG) se
 ### 📊 Contribution Graph  
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mr-Anderson-403&theme=react-dark" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=not-pointbreak&theme=react-dark" alt="Contribution Graph" />
 </p>
 
 ### 🔥 GitHub Streaks  
 
 <p align="center">
-  <img height="280em" src="https://streak-stats.demolab.com?user=Mr-Anderson-403&theme=dark&hide_border=true&border_radius=10" alt="GitHub Streak" />
+  <img height="280em" src="https://streak-stats.demolab.com?user=not-pointbreak&theme=dark&hide_border=true&border_radius=10" alt="GitHub Streak" />
 </p>
 ---
 
@@ -216,7 +216,7 @@ This project is a simple, self-contained Retrieval-Augmented Generation (RAG) se
 
 ## 🗂️ Top Languages  
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha-Beta-810&langs_count=10&layout=compact&theme=radical" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=not-pointbreak&langs_count=10&layout=compact&theme=radical" alt="Top Languages" />
 
 
 ---
